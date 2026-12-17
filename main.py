@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Dear, Grandpa put the TV remote in the fridge again. At least now the leftovers have volume control. xx"
+ENTRY = "Dear, Grandpa put the remote in the fridge again. Now the leftovers mute themselves when he snores. xx"
 
 
 def main() -> None:
